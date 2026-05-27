@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Talha Trader Logo Display</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #0d0d0d;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            font-family: Arial, sans-serif;
+            overflow: hidden;
+        }
+
+        /* Logo Card Container */
+        .logo-container {
+            position: relative;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Circular Logo Wrapper to match your design */
+        .logo-wrapper {
+            position: relative;
+            width: 350px;
+            height: 350px;
+            border-radius: 50%;
+            padding: 8px;
+            /* Glowing blue border effect to complement the stars */
+            background: linear-gradient(45deg, #0052ff, #00d2ff);
+            box-shadow: 0 0 25px rgba(0, 82, 255, 0.6);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Actual Logo Image */
+        .logo-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 4px solid #000;
+        }
+
+        /* Background radial ray effect matching the image */
+        .bg-rays {
+            position: absolute;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, rgba(0,0,0,0) 70%);
+            z-index: -1;
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="bg-rays"></div>
+
+    <div class="logo-container">
+        <div class="logo-wrapper">
+            <img class="logo-image" src="https://i.ibb.co/nsZV4gzN/icon.png" alt="Talha Trader Logo" onerror="this.onerror=null; this.src='https://i.ibb.co/nsZV4gzN/icon.png';">
+        </div>
+    </div>
+
+</body>
+</html>
